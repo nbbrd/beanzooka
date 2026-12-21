@@ -48,7 +48,7 @@
         <project.x.mainClass>beanzooka.Beanzooka</project.x.mainClass>
         <project.x.fileName>beanzooka</project.x.fileName>
         <project.x.splash>beanzooka/beanzooka.png</project.x.splash>
-        <heylogs.version>0.19.1</heylogs.version>
+        <heylogs.version>0.20.0</heylogs.version>
     </properties>
 
     <dependencyManagement>
